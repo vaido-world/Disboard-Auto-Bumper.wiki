@@ -16,3 +16,7 @@ Disboard Bumper is a Discord bot that writes `!d bump` into specified channel.
 Only one Disboard bumper bot can be deployed per free Heroku account.   
 Disboard bumper takes around ~700 of free dynos-hours per month.  
 
+The current usage of Dyos hours can be checked here.  
+https://dashboard.heroku.com/account/billing
+
+Or with a command of ``
