@@ -19,4 +19,5 @@ Disboard bumper takes around ~700 of free dynos-hours per month.
 The current usage of Dyos hours can be checked here.  
 https://dashboard.heroku.com/account/billing
 
-Or with a command of ``
+Or with a command of `heroku user:info`
+Source: https://help.heroku.com/FRHZA2YG/how-do-i-monitor-my-free-dyno-hours-quota
