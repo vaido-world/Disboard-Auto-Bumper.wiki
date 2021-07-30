@@ -12,3 +12,5 @@ This is made to stop the abuse of `!bump` command spam and to make sure that the
 
 Disboard Bumper is a Discord bot that writes `!d bump` into specified channel.
 
+## Dyna hours used by the Disboard bumper bot.
+
