@@ -21,3 +21,7 @@ https://dashboard.heroku.com/account/billing
 
 Or with a command of `heroku user:info`  
 Source: https://help.heroku.com/FRHZA2YG/how-do-i-monitor-my-free-dyno-hours-quota
+
+
+Maybe in the future it would be possible to write out the hours used by the bot itself.  
+https://stackoverflow.com/questions/67371333/heroku-stop-all-one-off-dynos-without-dyno-name
