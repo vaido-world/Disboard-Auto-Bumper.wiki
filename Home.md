@@ -7,7 +7,8 @@ to send a notice to the Disboard listing that the server is still active and hav
 
 The `!d bump` command is restricted to the usage period of every 2 hours.
 
-The most bumping 
+This is made to stop the abuse of `!bump` command spam and to make sure that the listing is not overwhelmed by constant change of server listing.
+
 
 Disboard Bumper is a Discord bot that writes `!d bump` into specified channel.
 
