@@ -25,3 +25,6 @@ Source: https://help.heroku.com/FRHZA2YG/how-do-i-monitor-my-free-dyno-hours-quo
 
 Maybe in the future it would be possible to write out the hours used by the bot itself.  
 https://stackoverflow.com/questions/67371333/heroku-stop-all-one-off-dynos-without-dyno-name
+
+## How Dyno Hours are used by bots
+https://stackoverflow.com/questions/54319830/heroku-free-tier-can-a-single-app-spend-all-dyno-quota/54333594#54333594
